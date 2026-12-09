@@ -1,5 +1,11 @@
 # ascendgtm-cli
 
+> **Retired (2026-12-09).** This CLI no longer works. It called the Ascend GTM Gateway's public MCP
+> endpoint (`POST /public-mcp` on `ascend-gateway-v5.ascendgtm.workers.dev`), and that gateway was
+> permanently stopped on 2026-12-07. The repository is archived and kept for reference only.
+> Site content is still available as plain markdown at `https://www.ascendgtm.net/<path>.md`
+> and through `https://www.ascendgtm.net/llms.txt`.
+
 The official CLI for [Ascend GTM](https://www.ascendgtm.net) — script Ascend's public,
 no-auth agent tools and site content from the terminal, without hand-rolling MCP
 JSON-RPC calls. This is the CLI referenced in ascendgtm.net's agent-readiness
